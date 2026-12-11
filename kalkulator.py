@@ -1,5 +1,5 @@
 #kalkulator.py - Kalkulator sederhana
-from utilitas import format_hasil, pangkat.
+from utilitas import format_hasil, pangkat
 
 
 def tambah(a, b):
@@ -20,6 +20,12 @@ def bagi(a, b):
 	return round(a / b, 2)
 
 
+def akar(a):
+	if a < 0:
+		return "Error: akar bilangan negatif"
+	return round(a ** 0.5, 2)
+
+
 if __name__ == "__main__":
 	print ("Kalkulator Sederhana")
 	print (format_hasil("+", 2, 3, tambah(2, 3)))
@@ -27,3 +33,4 @@ if __name__ == "__main__":
 	print (format_hasil("x", 6, 7, kali(6, 7)))
 	print (format_hasil(":", 8, 2, bagi(8, 2)))
 	print (format_hasil("^", 2, 10, pangkat(2, 10)))
+	print ("akar 16 =", akar(16))

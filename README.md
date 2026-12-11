@@ -2,8 +2,11 @@
 
 Proyek latihan praktikum Git.
 
-## Cara Menjalankan
+# Cara Menjalankan
 
 ```
 python3 kalkulator.py
 ```
+# Fitur
+
+- Penjumlahan dan pengurangan
